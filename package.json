@@ -1,0 +1,19 @@
+{
+  "name": "demo_aiml",
+  "version": "0.0.1",
+  "description": "A Demo to commit the project int Github",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "Y. Trilochan Sashank",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "nodemon": "^3.1.14"
+  }
+}
